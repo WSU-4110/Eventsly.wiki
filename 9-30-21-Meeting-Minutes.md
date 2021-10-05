@@ -17,5 +17,5 @@ Devin & Racquel - Create home page (page with map)
 Mark - Research and begin implementing Google Maps API
 Greg - Researching Flask; assisting in database and Google Maps API research and implementation.
 
-### Goal: 
+## Going Forward: 
 Have functional front-end that is able to be navigated. 
