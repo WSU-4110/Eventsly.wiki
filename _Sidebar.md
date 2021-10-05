@@ -1,0 +1,7 @@
+# Wiki
+
+***
+[Home](https://github.com/WSU-4110/Eventsly/wiki)
+
+## Scrum Meetings
+[9/28/21](https://github.com/WSU-4110/Eventsly/wiki/9-28-21-Meeting-Minutes)
