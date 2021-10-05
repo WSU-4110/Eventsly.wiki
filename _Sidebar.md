@@ -1,6 +1,4 @@
 # Wiki
-
-***
 [Home](https://github.com/WSU-4110/Eventsly/wiki)
 
 ## Scrum Meetings
