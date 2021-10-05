@@ -2,7 +2,7 @@
 ## Participants: 
 Greg, Racquel, Devin, Mark, CJ
 ## Summary: 
-Requirement gather
+Requirement gathering.
 ## Description: 
 Worked on gathering requirements - SRS assignment.
 Created all functional and non-functional requirements.
