@@ -13,7 +13,7 @@ the Flask code to render the webpages.
 Racquel began working on Assignment 3. UML diagrams were just covered in lecture today, so the group plans
 to meet again on Thursday to complete group portion of the assignment.
 
-## Upcoming Week:
+## Going Forward:
 Research and begin deploying Flask application with Heroku. 
 Make final adjustments to webpage stylings and apply stylings to all pages of the app. 
 Begin working on user login/registration functionality and learn how to use databases with Flask by working
