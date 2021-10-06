@@ -4,14 +4,16 @@ Greg, Racquel, Devin, Mark, CJ
 ## Summary: 
 Share progress, discussion future progression, and discuss Assignment 3.
 ## Description:
-Devin and Racquel have been working on the HTML markup and CSS stylings for the website.
-Mark was able to implement Google Maps via Leaflet into the website homepage and made adjustments to stylings.
-We plan to continue with Mark's styling for the overall theme of the app.
-Greg and CJ have been researching Flask and both completed a Flask tutorial to begin learning. 
-CJ redid the file structure for the application to satisfy Flask file structure requirements, and wrote
+* Devin and Racquel have been working on the HTML markup and CSS stylings for the website.
+* Mark was able to implement Google Maps via Leaflet into the website homepage and made adjustments to stylings.
+* We plan to continue with Mark's styling for the overall theme of the app.
+* Greg and CJ have been researching Flask and both completed a Flask tutorial to begin learning. 
+* CJ redid the file structure for the application to satisfy Flask file structure requirements, and wrote
 the Flask code to render the webpages.
-Racquel began working on Assignment 3. UML diagrams were just covered in lecture today, so the group plans
+* Racquel began working on Assignment 3. UML diagrams were just covered in lecture today, so the group plans
 to meet again on Thursday to complete group portion of the assignment.
+* Assigned sprint 1 stories to each group member for Parts 2 and 3 of the UML assignment.
+* Decided to switch from Netlify to Heroku to deploy our appplication as Heroku seems better suited for deploying a python application.
 
 ## Going Forward:
 Research and begin deploying Flask application with Heroku. 
