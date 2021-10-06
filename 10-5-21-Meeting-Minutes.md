@@ -16,7 +16,7 @@ to meet again on Thursday to complete group portion of the assignment.
 * Decided to switch from Netlify to Heroku to deploy our appplication as Heroku seems better suited for deploying a python application.
 
 ## Going Forward:
-Research and begin deploying Flask application with Heroku. 
-Make final adjustments to webpage stylings and apply stylings to all pages of the app. 
-Begin working on user login/registration functionality and learn how to use databases with Flask by working
+* Research and begin deploying Flask application with Heroku. 
+* Make final adjustments to webpage stylings and apply stylings to all pages of the app. 
+* Begin working on user registration functionality and learn how to use databases with Flask by working
 on that feature.
