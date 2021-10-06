@@ -13,7 +13,8 @@ the Flask code to render the webpages.
 * Racquel began working on Assignment 3. UML diagrams were just covered in lecture today, so the group plans
 to meet again on Thursday to complete group portion of the assignment.
 * Assigned sprint 1 stories to each group member for Parts 2 and 3 of the UML assignment.
-* Decided to switch from Netlify to Heroku to deploy our appplication as Heroku seems better suited for deploying a python application.
+* Decided to switch from Netlify to Heroku to deploy our application as Heroku seems better suited for deploying a python application.
+* Modified our requirements to get rid of duplicate requirements and add new requirements in their place.
 
 ## Going Forward:
 * Research and begin deploying Flask application with Heroku. 
