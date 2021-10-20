@@ -2,7 +2,7 @@
 ## Participants: 
 * Greg, Racquel, Devin, Mark, CJ
 ## Summary: 
-* Progress recap, planning upcoming work.
+Progress recap, planning upcoming work.
 ## Description:
 * Mark refactored some code to make our HTML more efficient with Flask.
 * Mark and CJ worked to reconfigure the database.
