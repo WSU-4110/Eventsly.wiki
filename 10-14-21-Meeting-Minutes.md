@@ -1,7 +1,8 @@
 # Date: 10/14/21
 ## Participants:
 Greg, Racquel, Devin, Mark, CJ
-## Summary: Troubleshooting and work sessions.
+## Summary: 
+Troubleshooting and work sessions.
 ## Description:
 * Having problems with setting secret key in flask for application.
 * Devin worked on event creation.
