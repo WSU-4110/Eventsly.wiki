@@ -15,3 +15,4 @@ developed.
 * CJ is working on Login feature and will continue that development.
 * Mark is working on general front end work such as styling our forms.
 * Devin will work on View Bookmarks feature.
+* CJ and Mark should be added as reviewers for all pull requests from now on.
