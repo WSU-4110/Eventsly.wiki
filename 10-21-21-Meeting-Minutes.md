@@ -10,9 +10,11 @@ developed.
 * Planned what everyone is going to work on going forward.
 * CJ was able to close Registration FR issue.
 * Mark was able to close the Navigation Bar FR issue.
+* Updated ReadME with instructions for running our program locally.
 ## Going Forward:
 * Racquel will write for the About Us page
 * CJ is working on Login feature and will continue that development.
 * Mark is working on general front end work such as styling our forms.
 * Devin will work on View Bookmarks feature.
+* Greg will work on Event Creation.
 * CJ and Mark should be added as reviewers for all pull requests from now on.
