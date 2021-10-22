@@ -1,6 +1,6 @@
 # Date: 10/19/21
 ## Participants: 
-* Greg, Racquel, Devin, Mark, CJ
+Greg, Racquel, Devin, Mark, CJ
 ## Summary: 
 Progress recap, planning upcoming work.
 ## Description:
