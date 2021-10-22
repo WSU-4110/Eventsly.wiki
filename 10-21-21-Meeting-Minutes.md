@@ -1,6 +1,6 @@
 # Date: 10/21/21
 ## Participants:
-* Racquel, Devin, Mark, CJ
+Racquel, Devin, Mark, CJ
 ## Summary:
 Catching up team members with code and tools.
 ## Description:
