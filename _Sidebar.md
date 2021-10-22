@@ -9,3 +9,4 @@
 * [10/12/21](https://github.com/WSU-4110/Eventsly/wiki/10-12-21-Meeting-Minutes)
 * [10/14/21](https://github.com/WSU-4110/Eventsly/wiki/10-14-21-Meeting-Minutes)
 * [10/19/21](https://github.com/WSU-4110/Eventsly/wiki/10-19-21-Meeting-Minutes)
+* [10/21/21](https://github.com/WSU-4110/Eventsly/wiki/10-21-21-Meeting-Minutes)
