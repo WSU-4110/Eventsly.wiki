@@ -17,4 +17,5 @@ developed.
 * Mark is working on general front end work such as styling our forms.
 * Devin will work on View Bookmarks feature.
 * Greg will work on Event Creation.
-* CJ and Mark should be added as reviewers for all pull requests from now on.
+* **CJ and Mark should be added as reviewers for all pull requests from now on.**
+* Remember to **make a new branch for every feature**. Keep all work for your feature on a single branch.
