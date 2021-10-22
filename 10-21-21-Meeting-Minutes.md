@@ -1,0 +1,15 @@
+# Date: 10/21/21
+## Participants:
+* Racquel, Devin, Mark, CJ
+## Summary:
+Catching up team members with code and tools.
+## Description:
+* Walked Racquel and Devin through what is going on in the code and the current features that have been
+developed.
+* Got Devin and Racquel set up with PostgreSQL and pgadmin4.
+* Planned what everyone is going to work on going forward.
+## Going Forward:
+* Racquel will write for the About Us page
+* CJ is working on Login feature and will continue that development.
+* Mark is working on general front end work such as styling our forms.
+* Devin will work on View Bookmarks feature.
