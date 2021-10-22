@@ -8,6 +8,8 @@ Catching up team members with code and tools.
 developed.
 * Got Devin and Racquel set up with PostgreSQL and pgadmin4.
 * Planned what everyone is going to work on going forward.
+* CJ was able to close Registration FR issue.
+* Mark was able to close the Navigation Bar FR issue.
 ## Going Forward:
 * Racquel will write for the About Us page
 * CJ is working on Login feature and will continue that development.
