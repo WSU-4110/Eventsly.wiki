@@ -1,6 +1,13 @@
 # Wiki
 * [Home](https://github.com/WSU-4110/Eventsly/wiki)
 
+## Documentation
+* ReadMe
+
+## Code Documents
+* Best practices
+* Bug management
+
 ## Scrum Meetings
 * [9/28/21](https://github.com/WSU-4110/Eventsly/wiki/9-28-21-Meeting-Minutes)
 * [9/30/21](https://github.com/WSU-4110/Eventsly/wiki/9-30-21-Meeting-Minutes)
@@ -10,3 +17,10 @@
 * [10/14/21](https://github.com/WSU-4110/Eventsly/wiki/10-14-21-Meeting-Minutes)
 * [10/19/21](https://github.com/WSU-4110/Eventsly/wiki/10-19-21-Meeting-Minutes)
 * [10/21/21](https://github.com/WSU-4110/Eventsly/wiki/10-21-21-Meeting-Minutes)
+
+## Sprint Planning
+* Sprint 1
+* Sprint 2
+
+## Sprint Retrospectives
+* Sprint 1
