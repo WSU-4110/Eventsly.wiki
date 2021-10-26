@@ -5,7 +5,7 @@ Code reviews and code review guidelines were discussed and implemented more begi
 
 ## Code Review Requirements
 The following Code Review process was implemented in Sprint 2 for our `master` branch.
-> 1. Any changes made to the `master` branch requires a pull request. No changes can be committed directly to `master`
-> 2. At least 2 team members must review and approve a pull request before it can be merged. The team reviewers are Greg, Mark, and CJ. 
-> 3. Git branch protections were used to also dismiss any approvals when new commits are pushed to an open pull request. This prevents any possibility of unchecked changes being accepted to `master`.
-> 4. All conversations in the Code Review must be marked as resolved before the pull request can be merged.
+ 1. Any changes made to the `master` branch requires a pull request. No changes can be committed directly to `master`
+ 2. At least 2 team members must review and approve a pull request before it can be merged. The team reviewers are Greg, Mark, and CJ. 
+ 3. Git branch protections were used to also dismiss any approvals when new commits are pushed to an open pull request. This prevents any possibility of unchecked changes being accepted to `master`.
+ 4. All conversations in the Code Review must be marked as resolved before the pull request can be merged.
