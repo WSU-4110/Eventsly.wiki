@@ -6,6 +6,8 @@
 
 ## Code Documents
 * [Best practices](https://github.com/WSU-4110/Eventsly/wiki/Best-Practices-and-Team-Guidelines)
+
+## Bug Management
 * Bug management
 
 ## Scrum Meetings
