@@ -1,3 +1,6 @@
+# Overview
+Documentation of Code Review best practices for team members to reference. Referencing this documentation before opening pull requests will help keep work moving along smoothly.
+
 ## Coding
 * Use descriptive naming for all variables, methods, etc.
 * Code should be self documenting. Use comments for complex code, but otherwise your code should be readable.
