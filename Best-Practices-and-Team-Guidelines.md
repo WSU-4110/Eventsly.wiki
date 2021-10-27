@@ -13,4 +13,8 @@ Documentation of Code Review best practices for team members to reference. Refer
 * Give a descriptive but concise synopsis of the branch in your pull request.
 * Respond to comments to acknowledge and follow-up when required changes are made.
 
+## Bug Fixing
+* When fixing a bug, open a new branch named bug/[name] and insert a relevant name to the branch.
+* When opening a pull request for a bug, give your pull request the title 'BUG: [issue]' where [issue] describes the issue that is being resolved.
+* Label your pull request with the 'Bug' label.
 
