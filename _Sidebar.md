@@ -28,3 +28,4 @@
 
 ## Sprint Retrospectives
 * [Sprint 1](https://github.com/WSU-4110/Eventsly/wiki/Sprint-1-Retrospective)
+* [Sprint 2](https://github.com/WSU-4110/Eventsly/wiki/Sprint-2-Retrospective)
