@@ -24,6 +24,7 @@
 ## Sprint Planning
 * [Sprint 1](https://github.com/WSU-4110/Eventsly/wiki/Sprint-1-Planning)
 * [Sprint 2](https://github.com/WSU-4110/Eventsly/wiki/Sprint-2-Planning)
+* [Sprint 3](https://github.com/WSU-4110/Eventsly/wiki/Sprint-3-Planning)
 
 ## Sprint Retrospectives
 * [Sprint 1](https://github.com/WSU-4110/Eventsly/wiki/Sprint-1-Retrospective)
