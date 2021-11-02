@@ -1,4 +1,3 @@
-# Sprint 2 Planning
 ## Objectives:
 * FR8. Create event
 * FR7. Search for events
