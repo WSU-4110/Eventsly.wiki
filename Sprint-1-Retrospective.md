@@ -7,11 +7,9 @@
 1. Our pushing out of features was great. We definitely all just worked the best we could on 
 everything even when there wasn’t as much clarity as there was now, indicating we all have the 
 motivation to get the project done.
-
 2. More clarity on goals/tasks. On peer reviews I did my best to think of what everyone did, 
 but then again I wasn’t 100% clear. I was focusing more on what I did. I also need to pay attention 
 the whole picture not just myself. 
-
 3. Same as 2. Get us up on clarity of goals and tasks every meeting (which we have started doing). 
 Otherwise we just need to keep working on features. 
 
