@@ -1,5 +1,3 @@
-# Sprint 1 Planning
-
 ## Objectives
 * Get flask environment set up.
 * Configure environments and tech stack.
