@@ -20,6 +20,8 @@
 * [10/14/21](https://github.com/WSU-4110/Eventsly/wiki/10-14-21-Meeting-Minutes)
 * [10/19/21](https://github.com/WSU-4110/Eventsly/wiki/10-19-21-Meeting-Minutes)
 * [10/21/21](https://github.com/WSU-4110/Eventsly/wiki/10-21-21-Meeting-Minutes)
+* [10/26/21](https://github.com/WSU-4110/Eventsly/wiki/10-26-21-Meeting-Minutes)
+* [11/2/21](https://github.com/WSU-4110/Eventsly/wiki/11-2-2021-Meeting-Minutes)
 
 ## Sprint Planning
 * [Sprint 1](https://github.com/WSU-4110/Eventsly/wiki/Sprint-1-Planning)
