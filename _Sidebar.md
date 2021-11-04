@@ -2,7 +2,7 @@
 * [Home](https://github.com/WSU-4110/Eventsly/wiki)
 
 ## Documentation
-* ReadMe
+* Documentation
 
 ## Code Reviews
 * [Code Reviews](https://github.com/WSU-4110/Eventsly/wiki/Code-Reviews)
