@@ -16,11 +16,11 @@ Documentation of Code Review best practices for team members to reference. Refer
 
 ## Branching
 ### Bugs
-* When fixing a bug, open a new branch named 'bug/[name]' and insert a relevant name to the branch.
+* When fixing a bug, open a new branch named `bug/[name]`and insert a relevant name to the branch.
 * When opening a pull request for a bug, give your pull request the title 'BUG: [issue]' where [issue] describes the issue that is being resolved.
 * Label your pull request with the 'Bug' label.
 
 ### Updates
-* When updating a feature, open a new branch named 'update/[feature]' where [feature] is the name of the feature you are updating.
+* When updating a feature, open a new branch named `update/[feature]` where [feature] is the name of the feature you are updating.
 * When opening a pull request for an update, give your pull request the title 'UPDATE: [feature]' where [feature] is the feature you are updating.
 * Label your pull request with the 'Enhancement' label
