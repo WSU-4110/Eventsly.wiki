@@ -1,0 +1,1 @@
+All HTML and CSS code for the frontend of Eventsly follows the [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html#CSS).
