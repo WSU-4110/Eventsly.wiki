@@ -1,8 +1,14 @@
 # Wiki
 * [Home](https://github.com/WSU-4110/Eventsly/wiki)
 
-## Documentation
-* [Documentation](https://github.com/WSU-4110/Eventsly/wiki/Documentation)
+## Features
+* Features
+
+## Software Design
+ * Software Design
+
+## Unit Testing
+* Unit Testing
 
 ## Code Reviews
 * [Code Reviews](https://github.com/WSU-4110/Eventsly/wiki/Code-Reviews)
@@ -13,6 +19,20 @@
 
 ## Bug Management
 * [Bug management](https://github.com/WSU-4110/Eventsly/wiki/Bug-Management)
+
+## Documentation
+* [Documentation](https://github.com/WSU-4110/Eventsly/wiki/Documentation)
+
+## Product Backlog
+ * Product Backlog
+
+## Sprint Planning
+* [Sprint 1](https://github.com/WSU-4110/Eventsly/wiki/Sprint-1-Planning)
+* [Sprint 2](https://github.com/WSU-4110/Eventsly/wiki/Sprint-2-Planning)
+* [Sprint 3](https://github.com/WSU-4110/Eventsly/wiki/Sprint-3-Planning)
+
+## Collaboration
+* Collaboration
 
 ## Scrum Meetings
 * [9/28/21](https://github.com/WSU-4110/Eventsly/wiki/9-28-21-Meeting-Minutes)
@@ -25,11 +45,6 @@
 * [10/21/21](https://github.com/WSU-4110/Eventsly/wiki/10-21-21-Meeting-Minutes)
 * [10/26/21](https://github.com/WSU-4110/Eventsly/wiki/10-26-21-Meeting-Minutes)
 * [11/2/21](https://github.com/WSU-4110/Eventsly/wiki/11-2-2021-Meeting-Minutes)
-
-## Sprint Planning
-* [Sprint 1](https://github.com/WSU-4110/Eventsly/wiki/Sprint-1-Planning)
-* [Sprint 2](https://github.com/WSU-4110/Eventsly/wiki/Sprint-2-Planning)
-* [Sprint 3](https://github.com/WSU-4110/Eventsly/wiki/Sprint-3-Planning)
 
 ## Sprint Retrospectives
 * [Sprint 1](https://github.com/WSU-4110/Eventsly/wiki/Sprint-1-Retrospective)
