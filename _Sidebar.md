@@ -9,6 +9,7 @@
 
 ## Coding Conventions
 * [Best practices](https://github.com/WSU-4110/Eventsly/wiki/Best-Practices-and-Team-Guidelines)
+* [Frontend Conventions](https://github.com/WSU-4110/Eventsly/wiki/Frontend-Conventions)
 
 ## Bug Management
 * Bug management
