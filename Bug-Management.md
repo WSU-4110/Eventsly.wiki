@@ -9,6 +9,6 @@ A list of all bugs during project development may be found below.
 
 | Bug Title                                | Requirement Type | Status |
 | ---------------------------------------- | ---------------- | ------ |
-| BUG: Deployment Crash (FileNotFoundError | Bug              | Closed |
-| BUG: Bookmark404                         | Bug              | Closed |
-| BUG: Logger and miscellaneous            | Bug              | Open   |
+| [BUG: Deployment Crash (FileNotFoundError)](https://github.com/WSU-4110/Eventsly/wiki/Frontend-Conventions) | Bug | Closed |
+| [BUG: Bookmark404](https://github.com/WSU-4110/Eventsly/pull/46)| Bug | Closed |
+| [BUG: Logger and miscellaneous](https://github.com/WSU-4110/Eventsly/pull/49) | Bug              | Open   |
