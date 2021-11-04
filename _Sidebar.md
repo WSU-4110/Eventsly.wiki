@@ -12,7 +12,7 @@
 * [Frontend Conventions](https://github.com/WSU-4110/Eventsly/wiki/Frontend-Conventions)
 
 ## Bug Management
-* Bug management
+* [Bug management](https://github.com/WSU-4110/Eventsly/wiki/Bug-Management)
 
 ## Scrum Meetings
 * [9/28/21](https://github.com/WSU-4110/Eventsly/wiki/9-28-21-Meeting-Minutes)
