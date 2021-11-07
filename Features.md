@@ -33,6 +33,10 @@
 | [FR16. Dashboard](https://github.com/WSU-4110/Eventsly/issues/47) | 3 | Functional | Open |
 | [FR17. Delete Event](https://github.com/WSU-4110/Eventsly/issues/50) | 3 | Functional | Open |
 | [FR18. About Us](https://github.com/WSU-4110/Eventsly/issues/52) | 5 | Functional | Open |
-| ------------- | -------- | ---------------- | ------ |
-| ------------- | -------- | ---------------- | ------ |
-
+| [NR3. Bookmark Privacy]https://github.com/WSU-4110/Eventsly/issues/18() | 4 | Non-Functional | Open |
+| [NR4. Bookmark Usability](https://github.com/WSU-4110/Eventsly/issues/19) | 3 | Non-Functional | Open  |
+| [NR5. Display Usability](https://github.com/WSU-4110/Eventsly/issues/20) | 4 | Non-Functional | Open |
+| [NR6. Event Creation Security](https://github.com/WSU-4110/Eventsly/issues/21) | 1 | Non-Functional | Closed |
+| [NR7. Event Organizer Modification](https://github.com/WSU-4110/Eventsly/issues/22) | 1 | Non-Functional | Open  |
+| [NR10. Frontend Maintainability](https://github.com/WSU-4110/Eventsly/issues/53) | 1 | Non-Functional | Open |
+| [NR11. Form Usability](https://github.com/WSU-4110/Eventsly/issues/54) | 1 | Non-Functional | Open |
