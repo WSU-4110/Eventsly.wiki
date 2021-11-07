@@ -32,7 +32,7 @@
 * [Sprint 3](https://github.com/WSU-4110/Eventsly/wiki/Sprint-3-Planning)
 
 ## Collaboration
-* Collaboration
+* [Collaboration](https://github.com/WSU-4110/Eventsly/wiki/Collaboration)
 
 ## Scrum Meetings
 * [9/28/21](https://github.com/WSU-4110/Eventsly/wiki/9-28-21-Meeting-Minutes)
