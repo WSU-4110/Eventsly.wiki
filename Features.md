@@ -33,3 +33,6 @@
 | [FR16. Dashboard](https://github.com/WSU-4110/Eventsly/issues/47) | 3 | Functional | Open |
 | [FR17. Delete Event](https://github.com/WSU-4110/Eventsly/issues/50) | 3 | Functional | Open |
 | [FR18. About Us](https://github.com/WSU-4110/Eventsly/issues/52) | 5 | Functional | Open |
+| ------------- | -------- | ---------------- | ------ |
+| ------------- | -------- | ---------------- | ------ |
+
