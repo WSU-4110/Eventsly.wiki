@@ -15,3 +15,21 @@
 ## Feature Table
 | Feature Title | Priority | Requirement Type | Status |
 | ------------- | -------- | ---------------- | ------ |
+| [FR1. Click Pins for Preview](https://github.com/WSU-4110/Eventsly/issues/1) | 1 | Functional | Closed |
+| [FR2. Expand pop-up page](https://github.com/WSU-4110/Eventsly/issues/2) | 1 | Functional  | Open |
+| [FR3. Account registration](https://github.com/WSU-4110/Eventsly/issues/3) | 2 | Functional | Closed |
+| [FR4. Account login](https://github.com/WSU-4110/Eventsly/issues/4) | 2 | Functional | Closed |
+| [FR5. Bookmark Events](https://github.com/WSU-4110/Eventsly/issues/5) | 3 | Functional | Open |
+| [FR6. View Bookmarks](https://github.com/WSU-4110/Eventsly/issues/6) | 3 | Functional | Open |
+| [FR7. Search for Events](https://github.com/WSU-4110/Eventsly/issues/7) | 4 | Functional | Closed |
+| [FR8. Create Event](https://github.com/WSU-4110/Eventsly/issues/8) | 1 | Functional | Open |
+| [FR9. Edit Event Information](https://github.com/WSU-4110/Eventsly/issues/9) | 3 | Functional | Open |
+| [FR10. Navigation Bar](https://github.com/WSU-4110/Eventsly/issues/10) | 1 | Functional | Closed |
+| [FR11. Remove Expired Events From Map](https://github.com/WSU-4110/Eventsly/issues/27) | 2 | Functional | Closed |
+| [FR12. Delete Account](https://github.com/WSU-4110/Eventsly/issues/28) | 5 | Functional | Open |
+| [FR13. Load Map](https://github.com/WSU-4110/Eventsly/issues/13) | 1 | Functional | Closed |
+| [FR14. Load Event Pins](https://github.com/WSU-4110/Eventsly/issues/14) | 1 | Functional | Closed |
+| [FR15. Sign Out](https://github.com/WSU-4110/Eventsly/issues/26) | 5 | Functional | Closed |
+| [FR16. Dashboard](https://github.com/WSU-4110/Eventsly/issues/47) | 3 | Functional | Open |
+| [FR17. Delete Event](https://github.com/WSU-4110/Eventsly/issues/50) | 3 | Functional | Open |
+| [FR18. About Us](https://github.com/WSU-4110/Eventsly/issues/52) | 5 | Functional | Open |
