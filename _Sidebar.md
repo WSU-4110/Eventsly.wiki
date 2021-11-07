@@ -24,7 +24,7 @@
 * [Documentation](https://github.com/WSU-4110/Eventsly/wiki/Documentation)
 
 ## Product Backlog
- * Product Backlog
+ * [Product Backlog](https://github.com/WSU-4110/Eventsly/wiki/Product-Backlog)
 
 ## Sprint Planning
 * [Sprint 1](https://github.com/WSU-4110/Eventsly/wiki/Sprint-1-Planning)
