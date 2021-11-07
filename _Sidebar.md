@@ -2,7 +2,7 @@
 * [Home](https://github.com/WSU-4110/Eventsly/wiki)
 
 ## Features
-* Features
+* [Features](https://github.com/WSU-4110/Eventsly/wiki/Features)
 
 ## Software Design
  * Software Design
