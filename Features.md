@@ -40,4 +40,6 @@
 | [NR7. Event Organizer Modification](https://github.com/WSU-4110/Eventsly/issues/22) | 1 | Non-Functional | Open  |
 | [NR10. Frontend Maintainability](https://github.com/WSU-4110/Eventsly/issues/53) | 1 | Non-Functional | Open |
 | [NR11. Form Usability](https://github.com/WSU-4110/Eventsly/issues/54) | 1 | Non-Functional | Open |
-| ------------- | -------- | ---------------- | ------ |
+| [BUG: Bookmark 404](https://github.com/WSU-4110/Eventsly/issues/56) | 1 | Bug | Closed |
+| [BUG: Deployment Crash (FileNotFoundError)](https://github.com/WSU-4110/Eventsly/issues/55) | 1 | Bug | Closed |
+| [BUG: Logger and miscellaneous](https://github.com/WSU-4110/Eventsly/issues/57) | 4 | Bug | Open |
