@@ -19,6 +19,7 @@ Project Insights by contributors can be found [here](https://github.com/WSU-4110
 * FR10. Navigation Bar
 * NR10. Frontend Maintainability
 * NR11. Form Usability
+* BUG: Deployment Crash (FileNotFoundError)
 
 ### CJ Fox
 * FR1. Click Pins for Preview
@@ -30,3 +31,5 @@ Project Insights by contributors can be found [here](https://github.com/WSU-4110
 * FR15. Sign Out
 * FR16. Dashboard
 * FR17. Delete Event
+* BUG: Logger and Miscellaneous
+* BUG: Bookmark 404
