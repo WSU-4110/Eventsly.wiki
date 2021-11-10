@@ -4,7 +4,7 @@ Project Insights by contributors can be found [here](https://github.com/WSU-4110
 ## Requirements Delivered by Team Members
 ### Greg Flores
 * FR7. Search For Events
-* FR8. Create event
+* FR8. Create Event
 
 ### Racquel Martens
 
