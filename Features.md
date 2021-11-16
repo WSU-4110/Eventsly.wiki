@@ -16,7 +16,7 @@
 | Feature Title | Priority | Requirement Type | Status |
 | ------------- | -------- | ---------------- | ------ |
 | [FR1. Click Pins for Preview](https://github.com/WSU-4110/Eventsly/issues/1) | 1 | Functional | Closed |
-| [FR2. Expand pop-up page](https://github.com/WSU-4110/Eventsly/issues/2) | 1 | Functional  | Open |
+| [FR2. Expand pop-up page](https://github.com/WSU-4110/Eventsly/issues/2) | 1 | Functional  | Closed |
 | [FR3. Account registration](https://github.com/WSU-4110/Eventsly/issues/3) | 2 | Functional | Closed |
 | [FR4. Account login](https://github.com/WSU-4110/Eventsly/issues/4) | 2 | Functional | Closed |
 | [FR5. Bookmark Events](https://github.com/WSU-4110/Eventsly/issues/5) | 3 | Functional | Closed |
