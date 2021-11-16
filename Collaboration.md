@@ -16,6 +16,7 @@ Project Insights by contributors can be found [here](https://github.com/WSU-4110
 * NR4. Bookmark Usability
 
 ### Mark Slattery
+* FR2. Expand Pop-up Page
 * FR13. Load Map
 * FR10. Navigation Bar
 * NR10. Frontend Maintainability
