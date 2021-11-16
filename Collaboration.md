@@ -7,6 +7,7 @@ Project Insights by contributors can be found [here](https://github.com/WSU-4110
 * FR8. Create Event
 
 ### Racquel Martens
+* About Us
 
 ### Devin Stawicki
 * FR5. Bookmark Events
