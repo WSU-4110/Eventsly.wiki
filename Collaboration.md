@@ -27,11 +27,13 @@ Project Insights by contributors can be found [here](https://github.com/WSU-4110
 * FR1. Click Pins for Preview
 * FR3. Account Registration
 * FR4. Account Login
+* FR9. Edit event information
 * FR11. Remove Expired Events From Map
 * FR12. Delete Account
 * FR14. Load Event Pins
 * FR15. Sign Out
 * FR16. Dashboard
 * FR17. Delete Event
+* NR7. Event Organizer Modification
 * BUG: Logger and Miscellaneous
 * BUG: Bookmark 404
