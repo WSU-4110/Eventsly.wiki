@@ -23,7 +23,7 @@
 | [FR6. View Bookmarks](https://github.com/WSU-4110/Eventsly/issues/6) | 3 | Functional | Closed |
 | [FR7. Search for Events](https://github.com/WSU-4110/Eventsly/issues/7) | 4 | Functional | Closed |
 | [FR8. Create Event](https://github.com/WSU-4110/Eventsly/issues/8) | 1 | Functional | Closed|
-| [FR9. Edit Event Information](https://github.com/WSU-4110/Eventsly/issues/9) | 3 | Functional | Open |
+| [FR9. Edit Event Information](https://github.com/WSU-4110/Eventsly/issues/9) | 3 | Functional | Closed |
 | [FR10. Navigation Bar](https://github.com/WSU-4110/Eventsly/issues/10) | 1 | Functional | Closed |
 | [FR11. Remove Expired Events From Map](https://github.com/WSU-4110/Eventsly/issues/27) | 2 | Functional | Closed |
 | [FR12. Delete Account](https://github.com/WSU-4110/Eventsly/issues/28) | 5 | Functional | Closed |
@@ -37,7 +37,7 @@
 | [NR4. Bookmark Usability](https://github.com/WSU-4110/Eventsly/issues/19) | 3 | Non-Functional | Closed |
 | [NR5. Display Usability](https://github.com/WSU-4110/Eventsly/issues/20) | 4 | Non-Functional | Closed |
 | [NR6. Event Creation Security](https://github.com/WSU-4110/Eventsly/issues/21) | 1 | Non-Functional | Closed |
-| [NR7. Event Organizer Modification](https://github.com/WSU-4110/Eventsly/issues/22) | 1 | Non-Functional | Open  |
+| [NR7. Event Organizer Modification](https://github.com/WSU-4110/Eventsly/issues/22) | 1 | Non-Functional | Closed |
 | [NR10. Frontend Maintainability](https://github.com/WSU-4110/Eventsly/issues/53) | 1 | Non-Functional | Closed |
 | [NR11. Form Usability](https://github.com/WSU-4110/Eventsly/issues/54) | 1 | Non-Functional | Closed |
 | [BUG: Bookmark 404](https://github.com/WSU-4110/Eventsly/issues/56) | 1 | Bug | Closed |
