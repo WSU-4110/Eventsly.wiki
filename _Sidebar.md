@@ -5,7 +5,7 @@
 * [Features](https://github.com/WSU-4110/Eventsly/wiki/Features)
 
 ## Software Design
- * Software Design
+ * [Software Design](https://github.com/WSU-4110/Eventsly/wiki/Software-Design)
 
 ## Unit Testing
 * Unit Testing
