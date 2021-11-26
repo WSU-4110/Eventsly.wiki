@@ -8,7 +8,7 @@
  * [Software Design](https://github.com/WSU-4110/Eventsly/wiki/Software-Design)
 
 ## Unit Testing
-* Unit Testing
+* [Unit Testing](https://github.com/WSU-4110/Eventsly/wiki/Unit-Testing)
 
 ## Code Reviews
 * [Code Reviews](https://github.com/WSU-4110/Eventsly/wiki/Code-Reviews)
