@@ -9,6 +9,7 @@ We also used a tool called 'coverage' to measure code coverage for our Python co
 ## Unit Tests
 ### Code Coverage
 Found on `project/build` branch.
+
 ![](https://github.com/WSU-4110/Eventsly/blob/master/codeCoverage.png)
 
 We created unit tests to test various routes for our application. We also used the 'coverage' tool to exclude code that cannot be tested such as application configuration and application logs.
