@@ -1,7 +1,7 @@
 # Overview
 Code reviews were not as present in Sprint 1 due to the majority of the sprint being spent getting all of our environments setup, configuring our workflow, and setting up our website hosting and code structure.
 
-Code reviews and code review guidelines were discussed and implemented more beginning with Sprint 2. Code reviews can be found within the [pull requests]() created for the `master` branch.
+Code reviews and code review guidelines were discussed and implemented more beginning with Sprint 2. Code reviews can be found within the [pull requests](https://github.com/WSU-4110/Eventsly/pulls?q=is%3Apr+is%3Aclosed) created for the `master` branch.
 
 ## Code Review Requirements
 The following Code Review process was implemented in Sprint 2 for our `master` branch.
