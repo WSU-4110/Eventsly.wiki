@@ -8,5 +8,5 @@ The `readme.md` file may be found [here](https://github.com/WSU-4110/Eventsly/bl
 The `readme.md` files contains documentation describing the contributors, the purpose of the project, functionalities, and the technology stack for the project.
 
 ## `installation.md`
-The `installation.md` file may be found [here]()
+The `installation.md` file may be found [here](https://github.com/WSU-4110/Eventsly/blob/stage/installation.md)
 The `installation.md` file contains documentation describing how the application can be installed/used.
