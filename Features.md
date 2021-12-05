@@ -8,9 +8,9 @@
 ## Feature Type Table
 | Requirement Type | Count Delivered |
 | ---------------- | --------------- |
-| Functional | |
-| Non-Functional | |
-| Bugs | |
+| Functional | 18 |
+| Non-Functional | 7 |
+| Bugs | 3 |
 
 ## Feature Table
 | Feature Title | Priority | Requirement Type | Status |
